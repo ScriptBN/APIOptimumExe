@@ -1,5 +1,5 @@
 -- SETTINGS
-local StatusURL = "https://raw.githubusercontent.com/ScriptBN/ip-optimum/refs/heads/main/ip-noting.lua" -- change this
+local StatusURL = "https://raw.githubusercontent.com/ScriptBN/Optimumstatuscheaker/refs/heads/main/Optimum-APIcheaker.txt" -- change this
 local KickMessage = "🔴Optimum Script Down🔴\n(Shutdown by the owner for maintenance, it will be back soon)"
 
 -- SERVICES
