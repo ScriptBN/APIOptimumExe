@@ -1,5 +1,5 @@
 -- SETTINGS
-local StatusURL = "https://pastebin.com/raw/YOUR_STATUS_CODE" -- change this
+local StatusURL = "https://raw.githubusercontent.com/ScriptBN/ip-optimum/refs/heads/main/ip-noting.lua" -- change this
 local KickMessage = "🔴Optimum Script Down🔴\n(Shutdown by the owner for maintenance, it will be back soon)"
 
 -- SERVICES
@@ -31,7 +31,7 @@ if checkStatus() then
     print("🟢 Script is UP, executing...")
 
     -- PUT YOUR MAIN SCRIPT HERE
-    loadstring(game:HttpGet("https://pastebin.com/raw/YOUR_MAIN_SCRIPT"))()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/ScriptBN/ip-optimum/refs/heads/main/ip-noting.lua"))()
 
 else
     warn("🔴 Script is DOWN")
